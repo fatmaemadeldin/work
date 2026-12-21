@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order — Funky Fish</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="hero-section" style="padding-bottom: 0;">
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand">🐟 Funky Fish</a>
+      <nav>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="products.html" data-i18n="nav.shop">Shop</a>
+        <a href="order.html" class="active" data-i18n="nav.order">Order</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="order.html" class="basket-link">
+          <span data-i18n="basket">Basket</span> (<span data-basket-count>0</span>)
+        </a>
+        <button id="langBtn" onclick="toggleLanguage()">العربية</button>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<div class="container" style="padding-top: 2rem;">
+  <div class="section-head" style="padding-top: 0;">
+    <h2 data-i18n="order.title">Complete your order</h2>
+  </div>
+
+  <div class="order-layout">
+    <div class="order-form-box">
+      <form onsubmit="handleOrderSubmit(event)">
+        <h3 data-i18n="form.details">Your Details</h3>
+        
+        <label data-i18n="form.name">Full Name</label>
+        <input type="text" required placeholder="John Smith">
+
+        <label data-i18n="form.phone">Phone Number</label>
+        <input type="tel" required placeholder="07123 456789">
+
+        <h3 data-i18n="form.delivery">Delivery Method</h3>
+        <div class="radio-group">
+          <label><input type="radio" name="delivery" value="collect" checked> <span data-i18n="form.collect">Click & Collect (From our unit)</span></label>
+          <label><input type="radio" name="delivery" value="deliver"> <span data-i18n="form.deliver">Local Delivery (Free within 2 miles)</span></label>
+        </div>
+
+        <label data-i18n="form.address">Delivery Address (if applicable)</label>
+        <textarea rows="3" placeholder="123 Fishing Lane..."></textarea>
+
+        <h3 data-i18n="form.payment">Payment Method</h3>
+        <div class="radio-group">
+          <label><input type="radio" name="payment" value="cash" checked> <span data-i18n="form.cash">Cash on Delivery/Collect</span></label>
+          <label><input type="radio" name="payment" value="bank"> <span data-i18n="form.bank">Bank Transfer</span></label>
+          <label><input type="radio" name="payment" value="card"> <span data-i18n="form.card">Card (Demo)</span></label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;" data-i18n="form.submit">Place Order</button>
+      </form>
+    </div>
+
+    <div class="order-summary-box">
+      <h3 data-i18n="basket.summary">Order Summary</h3>
+      <div id="basketItems"></div>
+      <div class="total-row">
+        <strong data-i18n="basket.total">Total:</strong>
+        <strong id="basketTotal">£0.00</strong>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer style="margin-top: 3rem;">
+  <div class="container">
+    <p data-i18n="footer.text">Funky Fish</p>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

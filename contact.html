@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Funky Fish</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="hero-section" style="padding-bottom: 0;">
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand">🐟 Funky Fish</a>
+      <nav>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="products.html" data-i18n="nav.shop">Shop</a>
+        <a href="order.html" data-i18n="nav.order">Order</a>
+        <a href="contact.html" class="active" data-i18n="nav.contact">Contact</a>
+        <a href="order.html" class="basket-link">
+          <span data-i18n="basket">Basket</span> (<span data-basket-count>0</span>)
+        </a>
+        <button id="langBtn" onclick="toggleLanguage()">العربية</button>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<div class="container" style="padding-top: 3rem; padding-bottom: 3rem;">
+  <div class="section-head" style="padding-top: 0;">
+    <h2 data-i18n="contact.title">We're here to help</h2>
+    <p data-i18n="contact.subtitle">Always available for support. Just give us a call or drop by.</p>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <h3 data-i18n="contact.address">📍 Our Address</h3>
+      <p>123 High Street<br>Local Town<br>AB1 2CD</p>
+    </div>
+    <div class="feature">
+      <h3 data-i18n="contact.phone">📞 Phone</h3>
+      <p>01234 567 890</p>
+      <p data-i18n="contact.hours">Mon - Fri: 9am - 5pm</p>
+    </div>
+    <div class="feature" style="border-top-color: var(--accent);">
+      <h3 style="color: var(--accent);" data-i18n="contact.bankTitle">🏦 Bank Details</h3>
+      <p><strong data-i18n="contact.bankName">Name:</strong> Funky Fish CIC</p>
+      <p><strong data-i18n="contact.bankSort">Sort Code:</strong> 00-00-00</p>
+      <p><strong data-i18n="contact.bankAcc">Account:</strong> 12345678</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p data-i18n="footer.text">Funky Fish</p>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

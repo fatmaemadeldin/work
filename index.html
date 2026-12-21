@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funky Fish — Fishing Kit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="hero-section">
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand">🐟 Funky Fish</a>
+      <nav>
+        <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+        <a href="products.html" data-i18n="nav.shop">Shop</a>
+        <a href="order.html" data-i18n="nav.order">Order</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="order.html" class="basket-link">
+          <span data-i18n="basket">Basket</span> (<span data-basket-count>0</span>)
+        </a>
+        <button id="langBtn" onclick="toggleLanguage()">العربية</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container hero-content">
+    <h1 data-i18n="hero.title">Fishing kit for everyone</h1>
+    <p data-i18n="hero.text">We supply fishing kit...</p>
+    <a href="products.html" class="btn btn-hero" data-i18n="hero.cta">Shop starter kits</a>
+  </div>
+</div>
+
+<div class="container">
+  <div class="features">
+    <div class="feature">
+      <h3 data-i18n="feat.free">Free local delivery</h3>
+      <p data-i18n="feat.free.d">Free delivery within a 2 mile radius.</p>
+    </div>
+    <div class="feature">
+      <h3 data-i18n="feat.collect">Click &amp; Collect</h3>
+      <p data-i18n="feat.collect.d">Order online and collect from our unit.</p>
+    </div>
+    <div class="feature">
+      <h3 data-i18n="feat.support">Here to help</h3>
+      <p data-i18n="feat.support.d">Always available for support — just give us a call.</p>
+    </div>
+    <div class="feature">
+      <h3 data-i18n="feat.starter">Low-cost starter kits</h3>
+      <p data-i18n="feat.starter.d">Everything you need to start fishing, at a low cost.</p>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="section-head">
+    <h2 data-i18n="home.featured">Starter kits</h2>
+  </div>
+  <div class="product-grid" id="featuredGrid"></div>
+  <div style="text-align:center; padding-bottom:3rem;">
+    <a href="products.html" class="btn btn-primary" data-i18n="btn.viewAll">View all products</a>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p data-i18n="footer.text">Funky Fish</p>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

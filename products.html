@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop — Funky Fish</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="hero-section" style="padding-bottom: 0;">
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand">🐟 Funky Fish</a>
+      <nav>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="products.html" class="active" data-i18n="nav.shop">Shop</a>
+        <a href="order.html" data-i18n="nav.order">Order</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="order.html" class="basket-link">
+          <span data-i18n="basket">Basket</span> (<span data-basket-count>0</span>)
+        </a>
+        <button id="langBtn" onclick="toggleLanguage()">العربية</button>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<div class="container">
+  <div class="section-head">
+    <h2 data-i18n="shop.title">Our products</h2>
+    <p data-i18n="shop.text">Five hand-picked items. More coming soon.</p>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+</div>
+
+<footer>
+  <div class="container">
+    <p data-i18n="footer.text">Funky Fish</p>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
